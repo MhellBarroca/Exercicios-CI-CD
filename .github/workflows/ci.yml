@@ -16,4 +16,4 @@ jobs:
           find . -name "*.html" | wc -l
 
       - name: Validar sintaxe do HTML
-        run: npx htmlhint index.html
+        run: npx htmlhint "**/*.html"
