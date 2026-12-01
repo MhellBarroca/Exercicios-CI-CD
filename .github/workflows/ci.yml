@@ -6,7 +6,14 @@ jobs:
   build:
     runs-on: ubuntu-latest
     steps:
+      - name: Checkout do código
+        uses: actions/checkout@v4
+
       - name: Checar arquivos estáticos
         run: |
           ls -R
-          echo "Todos os arquivos foram carregados no Runner!"
+          echo "Arquivos .html encontrados:"
+          find . -name "*.html" | wc -l
+
+      - name: Validar sintaxe do HTML
+        run: npx htmlhint index.html
