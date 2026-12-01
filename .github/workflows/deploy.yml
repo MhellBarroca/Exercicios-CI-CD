@@ -1,5 +1,5 @@
 
-name: Deploy do Projeto CI-CD
+name: Deploy do Meu Projeto - Exercícios DevOps
 
 on:
   push:
